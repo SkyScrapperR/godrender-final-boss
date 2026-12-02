@@ -55,6 +55,14 @@ def main() -> int:
     with open(output, "w", encoding="utf-8", newline="") as f:
         f.write(text)
 
+    # Read back and verify: a partial or mangled write must fail loudly
+    # instead of handing the judge a broken entry.
+    with open(output, encoding="utf-8", newline="") as f:
+        written = f.read()
+    if written != text:
+        print(f"error: read-back mismatch in {output}", file=sys.stderr)
+        return 1
+
     print(f"wrote {len(text.encode('utf-8'))} bytes to {output}")
     return 0
 
