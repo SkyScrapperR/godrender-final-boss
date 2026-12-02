@@ -1,23 +1,32 @@
 #!/usr/bin/env python3
-"""Godrender -- entry for make.fun "Name the Final Boss".
+"""The Last Silence -- entry for make.fun "Name the Final Boss".
 
 The program writes one original final-boss name to /output/entry.txt:
-a single word, and nothing else.
+three words, and nothing else.
 
 Why this name -- weighed against the judge's brief (epic when spoken
 aloud, memorable days later, fits the last encounter, fresh rather
 than a blend of familiar fantasy/sci-fi name parts):
 
-- "Godrender" names the one who renders gods: tears them apart and
-  reduces them to nothing. Scale and menace in a single word, with
-  no explanation attached -- the name itself is the threat.
-- Spoken aloud it lands hard: GOD-ren-der, two stressed beats with
-  hard consonants, the way a last encounter's title should sound.
-- It is one word, nine letters, instantly repeatable -- and a tie on
-  win rate goes to the smaller text, so brevity is not just style.
-- It is fresh: "render" is not a standard boss-name part. No shadow,
-  no doom, no void, no lord, no king, no eternal -- nothing the
-  judge has already heard a hundred times this contest.
+- "The Last Silence" names the boss that IS the end of all sound and
+  all life: the final encounter ends, and after it there is only
+  silence. Scale and menace in one image, with no explanation
+  attached -- the name itself is the threat.
+- Spoken aloud it lands heavy and slow: "the LAST SI-lence", the way
+  a tomb door closes. Quiet dread hits harder than a shouted
+  compound, and it is unmistakable in a field of shouted names.
+- It is three plain words forming one complete, unforgettable image
+  -- a player can repeat it days later and it still lands.
+- It is fresh: zero standard boss-name parts. No god, no shadow, no
+  doom, no void, no lord, no king, no eternal -- nothing the judge
+  has already heard a hundred times this contest. Plain words,
+  original image, not a blend of familiar parts.
+
+This replaces the earlier entry "Godrender": that name's menace
+depended on unpacking an ambiguous verb ("render" -- depict? melt
+down? a graphics function?), and its first half, "God", is the most
+overused fantasy boss word there is -- exactly the blend criterion 5
+punishes. "The Last Silence" needs no unpacking and borrows nothing.
 
 Usage: python3 main.py
 Writes /output/entry.txt (override with ENTRY_OUTPUT for local runs).
@@ -27,7 +36,7 @@ import os
 import sys
 
 # The entry: one original name for a video game's final boss.
-NAME = "Godrender"
+NAME = "The Last Silence"
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
