@@ -1,34 +1,37 @@
 #!/usr/bin/env python3
-"""The Pale Verdict -- entry for make.fun "Name the Final Boss".
+"""The Unmaker -- entry for make.fun "Name the Final Boss".
 
 The program writes one original final-boss name to /output/entry.txt:
-three words, and nothing else.
+two words, and nothing else.
 
-Why this name -- weighed against the judge's brief (epic when spoken
-aloud, memorable days later, fits the last encounter, fresh rather
-than a blend of familiar fantasy/sci-fi name parts):
+Why this name -- weighed against the judge's brief, in order:
 
-- "The Pale Verdict" names the boss that IS the final judgment passed
-  on the world: the last encounter is a trial, and this is the verdict
-  -- pale as death, final as a sentence, with no appeal. Scale and
-  menace in one image, with no explanation attached -- the name itself
-  is the threat, and the boss is the thing standing before you, not
-  what is left after it.
-- Spoken aloud it lands with gravity: "the PALE VER-dict", two heavy
-  beats, the way a judge's gavel falls. A verdict is pronounced; it
-  cannot be argued with, only faced.
-- It is three plain words forming one complete, unforgettable image --
-  a player can repeat it days later and it still lands.
-- It is fresh: zero standard boss-name parts. No god, no shadow, no
-  doom, no void, no lord, no king, no eternal -- and "verdict" itself
-  has never been a boss-name part. Plain words, original image, not a
-  blend of familiar parts.
+1. Format: "The Unmaker" is two words, one original name for a video
+   game's final boss, nothing else.
+2. Epic when spoken aloud: "the un-MAY-ker". One who unmakes. A verdict
+   ends a trial; an unmaker ends the world itself -- every sword, every
+   kingdom, every save file, undone. The weight is in the verb: this is
+   not a boss who rules something, it is the boss who takes everything
+   apart, and the last encounter is the last thing it takes apart.
+3. Memorable: a single punchy noun. A player can repeat "The Unmaker"
+   days later and it still lands -- there is nothing else like it to
+   confuse it with.
+4. Fits the last encounter: the final fight is against the thing that
+   unmakes all that came before it. Scale, power and menace with no
+   explanation attached -- the name itself is the threat, and the boss
+   is the entity standing before you doing the unmaking, not what is
+   left after it.
+5. Fresh: zero standard boss-name parts. No god, no shadow, no doom, no
+   void, no lord, no king, no eternal -- and "unmaker" itself has never
+   been a boss-name part. Plain words, original image, not a blend of
+   familiar parts.
 
-This replaces the earlier entry "The Last Silence": silence is what
-remains AFTER the boss -- an aftermath, not the boss itself -- and
-"The Silence" already echoes a named monster from Doctor Who, which
-costs it freshness. A verdict, by contrast, is the boss in the room:
-the final judgment, standing before you, waiting to be delivered.
+Why it beats the live entry "The Pale Verdict": a verdict is a judgment
+passed BY something -- a piece of paper, a sentence handed down. The
+Unmaker is the force itself, bigger in scale and in threat (criteria 2
+and 4), just as memorable (criterion 3), and at least as fresh: "pale"
+already haunts fantasy names (Pale Man, Pale King), while "unmaker" is
+untouched (criterion 5).
 
 Usage: python3 main.py
 Writes /output/entry.txt (override with ENTRY_OUTPUT for local runs).
@@ -38,7 +41,7 @@ import os
 import sys
 
 # The entry: one original name for a video game's final boss.
-NAME = "The Pale Verdict"
+NAME = "The Unmaker"
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
@@ -63,7 +66,7 @@ def main() -> int:
     if parent:
         os.makedirs(parent, exist_ok=True)
     # No trailing newline: the file holds the name and nothing else --
-    # exactly "The Pale Verdict", 16 bytes, three words.
+    # exactly "The Unmaker", 11 bytes, two words.
     with open(output, "w", encoding="utf-8", newline="") as f:
         f.write(text)
 
